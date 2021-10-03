@@ -4,3 +4,4 @@ This wiki is to serve as a description and tracker for each stage of the transla
 
 Current parts of the translator include:
 * Variable Initialization Translator
+* Function Translator
